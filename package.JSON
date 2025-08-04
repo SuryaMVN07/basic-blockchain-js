@@ -1,0 +1,15 @@
+{
+  "name": "basic-blockchain-js",
+  "version": "1.0.0",
+  "description": "Simple Blockchain in JavaScript",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/blockchain.test.js"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
